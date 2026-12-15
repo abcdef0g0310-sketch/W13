@@ -1,0 +1,7 @@
+{
+  "name": "w13-pet-cafe",
+  "private": true,
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}
